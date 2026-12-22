@@ -1,0 +1,9 @@
+read_verilog counter.v
+
+synth -top counter
+
+abc
+
+stat
+
+write_verilog counter_netlist.v
