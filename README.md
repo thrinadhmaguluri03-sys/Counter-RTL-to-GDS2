@@ -29,13 +29,13 @@ During the initial implementation, the power distribution network generation fai
 
 To resolve this issue, the floorplanning configuration was modified by increasing the die and core dimensions. After updating the configuration, the OpenLane flow completed successfully.
 
-# 4.1 Floorplanning
+## 4.1 Floorplanning
 
 Floorplanning was performed to define the physical boundaries of the design. The die area, core area, input/output pin locations, and power distribution network were established during this stage.
 
 The floorplan was configured to provide sufficient space for standard-cell placement and power routing.
 
-# 4.2 Placement
+## 4.2 Placement
 
 During placement, the synthesized standard cells were arranged within the defined core area.
 
@@ -43,7 +43,7 @@ The placement process included global placement, detailed placement, and optimiz
 
 Placement timing reports were generated to analyze the design after cells were positioned.
 
-# 4.3 Clock Tree Synthesis
+## 4.3 Clock Tree Synthesis
 
 Clock Tree Synthesis (CTS) was performed to create a clock distribution network for the sequential elements.
 
@@ -51,7 +51,7 @@ The CTS stage generated reports for maximum and minimum timing paths, clock skew
 
 These reports were collected to study the clock distribution characteristics of the implemented design.
 
-# 4.4 Routing
+## 4.4 Routing
 
 After CTS, global and detailed routing were performed to establish physical connections between the standard cells.
 
